@@ -80,7 +80,12 @@ If the first cell prints "Can't find steam_games.csv," check that the file is in
 **Recommendation for the streamer:** stream Counter-Strike 2 first, since it has the biggest crowd and long playtime. The "Best to stream right now" list in the notebook shows which shortlist games have at least 10,000 players online today. See the last cells of the notebook for the output from the latest run.
 
 ## AI Use Disclosure
-Coming soon
+I used AI tools: Yes
+Tools: Claude
+What I asked: draft the sub questions cells and plan
+What I added, changed, or fixed in the AI's output: changed the text cells and erros
+What I designed and wrote entirely myself: The sub questions and the problem and recomendation for the user
+I understand every line of code I am submitting: Yes
 
 ## Author
 Suryateja Billakanti
