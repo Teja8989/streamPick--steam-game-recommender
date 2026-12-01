@@ -20,7 +20,7 @@ The [Steam Games Dataset](https://www.kaggle.com/datasets/artermiloff/steam-game
 
 ## Built with
 - Python and pandas, in Google Colab
-- Coming soon: my outside tool
+- - Steam web API (`GetNumberOfCurrentPlayers`) for live player counts, using the `requests` package
 
 ## How to run it
 
