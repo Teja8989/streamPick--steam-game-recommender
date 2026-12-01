@@ -32,7 +32,48 @@ The [Steam Games Dataset](https://www.kaggle.com/datasets/artermiloff/steam-game
 If the first cell prints "Can't find steam_games.csv," check that the file is in your Drive and run that cell again.
 
 ## Example output
-Coming soon
+
+
+**Sub-question 1:** Counter-Strike 2 has the highest peak, with 1,212,356 players online at once:
+
+```
+       appid                  name  peak_ccu  live_now
+0        730      Counter-Strike 2   1212356   <paste>
+181  2246340  Monster Hunter Wilds    703236   <paste>
+1     578080   PUBG: BATTLEGROUNDS    616738   <paste>
+2        570                Dota 2    555977   <paste>
+911  2001120         Split Fiction    201694   <paste>
+```
+
+**Sub-question 2:** FINAL FANTASY XIV Online keeps players longest, at about 838 hours on average:
+
+```
+                         name  avg_playtime_hours
+254  FINAL FANTASY XIV Online               837.6
+2                      Dota 2               717.2
+0            Counter-Strike 2               553.2
+220           Killing Floor 2               546.2
+7                        Rust               353.2
+```
+
+**Sub-question 3 (my own idea):** NBA 2K25 has the most active community, with 0.059 peak players per owner:
+
+```
+                       name  peak_per_owner
+988                NBA 2K25        0.059031
+359        EA SPORTS FC™ 25        0.044683
+826    Farming Simulator 25        0.039776
+286  ARK: Survival Ascended        0.018929
+793               Anno 1800        0.018903
+```
+
+**The shortlist:** the 5 games that score best across all three sub-questions, each printed as a card with its live player count:
+
+```
+<paste the 5 card lines from Cell 8 here>
+```
+
+**Recommendation for the streamer:** stream Counter-Strike 2 first, since it has the biggest crowd and long playtime. The "Best to stream right now" list in the notebook shows which shortlist games have at least 10,000 players online today. See the last cells of the notebook for the output from the latest run.
 
 ## AI Use Disclosure
 Coming soon
