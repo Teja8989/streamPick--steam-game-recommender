@@ -4,7 +4,9 @@ My app helps a Twitch or YouTube streamer decide which Steam game to play next b
 activity, average playtime, and positive user reviews.
 
 > A course project for **MIST 4600: Computer Programming in Business** at the University of Georgia's Terry College of Business (Fall 2026).
+## Live app
 
+Try it here:https://streampick--steam-game-recommender-zk7dke4fpllffq5z6bbwar.streamlit.app/
 ## Problem
 Who your user is, what decision they have to make, and why it's hard without your app. (2-3 sentences)
 The user is a yt streamer and they can choose which game to play by comparing stats. Without my app youtube gamers or twitch streamers would have to scroll through a bunch of games with no knowledge of whats trending.
