@@ -11,10 +11,9 @@ The user is a yt streamer and they can choose which game to play by comparing st
 
 ## What it does
 My app answers three questions:
-1. **Sub-question 1**:Which Steam games have the highest peak number of players online at
-the same time?
-2. **Sub-question 2:** Which games have the longest average playtime per owner? 
-3. **Sub-question 3:** Which games have the most peak players relative to how many people own them (the most active community)?
+1. **Sub-question 1**:Which Steam games have the highest peak number of players online at the same time?
+2. **Sub-question 2:** Which games have the longest average playtime per owner?
+3. **Sub-question 3:** Which games have the most peak players relative to how many people own them (the most active community)?(own)
    
 ## Data
 The [Steam Games Dataset](https://www.kaggle.com/datasets/artermiloff/steam-games-dataset) on Kaggle, collected in March 2025. The dataset is shared under the MIT License by its creator, artermiloff. This repo uses `steam_games.csv`, a smaller file made for the course: the 1,000 games with the most reviews.
