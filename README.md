@@ -86,7 +86,7 @@ If the first cell prints "Can't find steam_games.csv," check that the file is in
 
 -Tools: Claude
 
--What I asked: draft the sub questions cells and plan
+-What I asked: draft the sub questions cells and plan, and help with the streamlit app
 
 -What I added, changed, or fixed in the AI's output: changed the text cells and erros
 
