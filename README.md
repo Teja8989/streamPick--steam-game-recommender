@@ -81,10 +81,15 @@ If the first cell prints "Can't find steam_games.csv," check that the file is in
 
 ## AI Use Disclosure
 -I used AI tools: Yes
+
 -Tools: Claude
+
 -What I asked: draft the sub questions cells and plan
+
 -What I added, changed, or fixed in the AI's output: changed the text cells and erros
+
 -What I designed and wrote entirely myself: The sub questions and the problem and recomendation for the user
+
 -I understand every line of code I am submitting: Yes
 
 ## Author
