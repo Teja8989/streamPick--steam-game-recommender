@@ -70,7 +70,11 @@ If the first cell prints "Can't find steam_games.csv," check that the file is in
 **The shortlist:** the 5 games that score best across all three sub-questions, each printed as a card with its live player count:
 
 ```
-<paste the 5 card lines from Cell 8 here>
+- Counter-Strike 2
+- Rust
+- Hearts of Iron IV
+- DayZ
+- ARK: Survival Ascended
 ```
 
 **Recommendation for the streamer:** stream Counter-Strike 2 first, since it has the biggest crowd and long playtime. The "Best to stream right now" list in the notebook shows which shortlist games have at least 10,000 players online today. See the last cells of the notebook for the output from the latest run.
