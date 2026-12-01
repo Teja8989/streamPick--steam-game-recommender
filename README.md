@@ -1,7 +1,7 @@
 streamPick_steam_game_recommender
 
 My app helps a Twitch or YouTube streamer decide which Steam game to play next by comparing player
-activity, average playtime, and positive user reviews.
+activity, average playtime, and active community
 
 > A course project for **MIST 4600: Computer Programming in Business** at the University of Georgia's Terry College of Business (Fall 2026).
 ## Live app
