@@ -23,7 +23,13 @@ The [Steam Games Dataset](https://www.kaggle.com/datasets/artermiloff/steam-game
 - Coming soon: my outside tool
 
 ## How to run it
-Coming soon
+
+1. Click **Open in Colab** at the top of the notebook, or open `streamPick_steam_game_recommender.ipynb` from this repository in [Google Colab](https://colab.research.google.com/).
+2. Put `steam_games.csv` (in this repository) in your Google Drive, in the same folder as the notebook. The first cell looks for it in My Drive and in folders up to 3 levels down.
+3. No API key is needed. The notebook uses Steam's public web API for live player counts, so there are no Colab Secrets to add. You do need an internet connection.
+4. Choose **Runtime → Run all**. Allow access to Google Drive when Colab asks. The last cell takes about 10 seconds because it checks live players for 5 games.
+
+If the first cell prints "Can't find steam_games.csv," check that the file is in your Drive and run that cell again.
 
 ## Example output
 Coming soon
